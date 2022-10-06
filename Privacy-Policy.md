@@ -1,0 +1,1 @@
+The app (Hockey Highlights) does not gather, store, or use any user data.
